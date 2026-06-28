@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  web_mutiara:
+    build: .
+    container_name: web_251572010032
+    ports:
+      - "8084:80"
+    restart: always
